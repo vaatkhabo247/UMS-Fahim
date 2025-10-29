@@ -1,0 +1,5 @@
+{
+  "name": "AI University Management System",
+  "description": "A modern, AI-powered dashboard for managing university operations, designed for administrators, teachers, and students. Features role-based views, data visualizations, and an integrated Gemini-powered smart assistant.",
+  "requestFramePermissions": []
+}
